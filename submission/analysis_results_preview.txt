@@ -1,0 +1,200 @@
+﻿{
+  "basic_stats": {
+    "total_titles": 8806,
+    "movies": 6130,
+    "tv_shows": 2676,
+    "unique_directors": 4529,
+    "unique_countries": 132,
+    "year_range": {
+      "earliest": 1925,
+      "latest": 2021
+    },
+    "movie_percentage": 69.61162843515784,
+    "tv_show_percentage": 30.388371564842153
+  },
+  "content_trends": {
+    "yearly_content": {
+      "1925": {
+        "total_content": 1,
+        "movies": 0,
+        "tv_shows": 1,
+        "movie_ratio": 0.0
+      },
+      "1942": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1943": {
+        "total_content": 3,
+        "movies": 3,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1944": {
+        "total_content": 3,
+        "movies": 3,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1945": {
+        "total_content": 4,
+        "movies": 3,
+        "tv_shows": 1,
+        "movie_ratio": 0.75
+      },
+      "1946": {
+        "total_content": 2,
+        "movies": 1,
+        "tv_shows": 1,
+        "movie_ratio": 0.5
+      },
+      "1947": {
+        "total_content": 1,
+        "movies": 1,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1954": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1955": {
+        "total_content": 3,
+        "movies": 3,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1956": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1958": {
+        "total_content": 3,
+        "movies": 3,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1959": {
+        "total_content": 1,
+        "movies": 1,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1960": {
+        "total_content": 4,
+        "movies": 4,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1961": {
+        "total_content": 1,
+        "movies": 1,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1962": {
+        "total_content": 3,
+        "movies": 3,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1963": {
+        "total_content": 2,
+        "movies": 1,
+        "tv_shows": 1,
+        "movie_ratio": 0.5
+      },
+      "1964": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1965": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1966": {
+        "total_content": 1,
+        "movies": 1,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1967": {
+        "total_content": 5,
+        "movies": 4,
+        "tv_shows": 1,
+        "movie_ratio": 0.8
+      },
+      "1968": {
+        "total_content": 3,
+        "movies": 3,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1969": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1970": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1971": {
+        "total_content": 5,
+        "movies": 5,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1972": {
+        "total_content": 5,
+        "movies": 4,
+        "tv_shows": 1,
+        "movie_ratio": 0.8
+      },
+      "1973": {
+        "total_content": 10,
+        "movies": 10,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1974": {
+        "total_content": 7,
+        "movies": 6,
+        "tv_shows": 1,
+        "movie_ratio": 0.8571428571428571
+      },
+      "1975": {
+        "total_content": 7,
+        "movies": 7,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1976": {
+        "total_content": 9,
+        "movies": 9,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1977": {
+        "total_content": 7,
+        "movies": 6,
+        "tv_shows": 1,
+        "movie_ratio": 0.8571428571428571
+      },
+      "1978": {
+        "total_content": 7,
+        "movies": 7,
+        "tv_shows": 0,

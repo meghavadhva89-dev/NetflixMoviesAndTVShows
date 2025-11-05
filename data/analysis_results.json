@@ -1,0 +1,833 @@
+{
+  "basic_stats": {
+    "total_titles": 8806,
+    "movies": 6130,
+    "tv_shows": 2676,
+    "unique_directors": 4529,
+    "unique_countries": 132,
+    "year_range": {
+      "earliest": 1925,
+      "latest": 2021
+    },
+    "movie_percentage": 69.61162843515784,
+    "tv_show_percentage": 30.388371564842153
+  },
+  "content_trends": {
+    "yearly_content": {
+      "1925": {
+        "total_content": 1,
+        "movies": 0,
+        "tv_shows": 1,
+        "movie_ratio": 0.0
+      },
+      "1942": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1943": {
+        "total_content": 3,
+        "movies": 3,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1944": {
+        "total_content": 3,
+        "movies": 3,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1945": {
+        "total_content": 4,
+        "movies": 3,
+        "tv_shows": 1,
+        "movie_ratio": 0.75
+      },
+      "1946": {
+        "total_content": 2,
+        "movies": 1,
+        "tv_shows": 1,
+        "movie_ratio": 0.5
+      },
+      "1947": {
+        "total_content": 1,
+        "movies": 1,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1954": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1955": {
+        "total_content": 3,
+        "movies": 3,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1956": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1958": {
+        "total_content": 3,
+        "movies": 3,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1959": {
+        "total_content": 1,
+        "movies": 1,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1960": {
+        "total_content": 4,
+        "movies": 4,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1961": {
+        "total_content": 1,
+        "movies": 1,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1962": {
+        "total_content": 3,
+        "movies": 3,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1963": {
+        "total_content": 2,
+        "movies": 1,
+        "tv_shows": 1,
+        "movie_ratio": 0.5
+      },
+      "1964": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1965": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1966": {
+        "total_content": 1,
+        "movies": 1,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1967": {
+        "total_content": 5,
+        "movies": 4,
+        "tv_shows": 1,
+        "movie_ratio": 0.8
+      },
+      "1968": {
+        "total_content": 3,
+        "movies": 3,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1969": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1970": {
+        "total_content": 2,
+        "movies": 2,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1971": {
+        "total_content": 5,
+        "movies": 5,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1972": {
+        "total_content": 5,
+        "movies": 4,
+        "tv_shows": 1,
+        "movie_ratio": 0.8
+      },
+      "1973": {
+        "total_content": 10,
+        "movies": 10,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1974": {
+        "total_content": 7,
+        "movies": 6,
+        "tv_shows": 1,
+        "movie_ratio": 0.8571428571428571
+      },
+      "1975": {
+        "total_content": 7,
+        "movies": 7,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1976": {
+        "total_content": 9,
+        "movies": 9,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1977": {
+        "total_content": 7,
+        "movies": 6,
+        "tv_shows": 1,
+        "movie_ratio": 0.8571428571428571
+      },
+      "1978": {
+        "total_content": 7,
+        "movies": 7,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1979": {
+        "total_content": 11,
+        "movies": 10,
+        "tv_shows": 1,
+        "movie_ratio": 0.9090909090909091
+      },
+      "1980": {
+        "total_content": 11,
+        "movies": 11,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1981": {
+        "total_content": 13,
+        "movies": 12,
+        "tv_shows": 1,
+        "movie_ratio": 0.9230769230769231
+      },
+      "1982": {
+        "total_content": 17,
+        "movies": 17,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1983": {
+        "total_content": 11,
+        "movies": 11,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1984": {
+        "total_content": 12,
+        "movies": 12,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1985": {
+        "total_content": 10,
+        "movies": 9,
+        "tv_shows": 1,
+        "movie_ratio": 0.9
+      },
+      "1986": {
+        "total_content": 13,
+        "movies": 11,
+        "tv_shows": 2,
+        "movie_ratio": 0.8461538461538461
+      },
+      "1987": {
+        "total_content": 8,
+        "movies": 8,
+        "tv_shows": 0,
+        "movie_ratio": 1.0
+      },
+      "1988": {
+        "total_content": 18,
+        "movies": 16,
+        "tv_shows": 2,
+        "movie_ratio": 0.8888888888888888
+      },
+      "1989": {
+        "total_content": 16,
+        "movies": 15,
+        "tv_shows": 1,
+        "movie_ratio": 0.9375
+      },
+      "1990": {
+        "total_content": 22,
+        "movies": 19,
+        "tv_shows": 3,
+        "movie_ratio": 0.8636363636363636
+      },
+      "1991": {
+        "total_content": 17,
+        "movies": 16,
+        "tv_shows": 1,
+        "movie_ratio": 0.9411764705882353
+      },
+      "1992": {
+        "total_content": 23,
+        "movies": 20,
+        "tv_shows": 3,
+        "movie_ratio": 0.8695652173913043
+      },
+      "1993": {
+        "total_content": 28,
+        "movies": 24,
+        "tv_shows": 4,
+        "movie_ratio": 0.8571428571428571
+      },
+      "1994": {
+        "total_content": 22,
+        "movies": 20,
+        "tv_shows": 2,
+        "movie_ratio": 0.9090909090909091
+      },
+      "1995": {
+        "total_content": 25,
+        "movies": 23,
+        "tv_shows": 2,
+        "movie_ratio": 0.92
+      },
+      "1996": {
+        "total_content": 24,
+        "movies": 21,
+        "tv_shows": 3,
+        "movie_ratio": 0.875
+      },
+      "1997": {
+        "total_content": 38,
+        "movies": 34,
+        "tv_shows": 4,
+        "movie_ratio": 0.8947368421052632
+      },
+      "1998": {
+        "total_content": 36,
+        "movies": 32,
+        "tv_shows": 4,
+        "movie_ratio": 0.8888888888888888
+      },
+      "1999": {
+        "total_content": 39,
+        "movies": 32,
+        "tv_shows": 7,
+        "movie_ratio": 0.8205128205128205
+      },
+      "2000": {
+        "total_content": 37,
+        "movies": 33,
+        "tv_shows": 4,
+        "movie_ratio": 0.8918918918918919
+      },
+      "2001": {
+        "total_content": 45,
+        "movies": 40,
+        "tv_shows": 5,
+        "movie_ratio": 0.8888888888888888
+      },
+      "2002": {
+        "total_content": 51,
+        "movies": 44,
+        "tv_shows": 7,
+        "movie_ratio": 0.8627450980392157
+      },
+      "2003": {
+        "total_content": 61,
+        "movies": 51,
+        "tv_shows": 10,
+        "movie_ratio": 0.8360655737704918
+      },
+      "2004": {
+        "total_content": 64,
+        "movies": 55,
+        "tv_shows": 9,
+        "movie_ratio": 0.859375
+      },
+      "2005": {
+        "total_content": 80,
+        "movies": 67,
+        "tv_shows": 13,
+        "movie_ratio": 0.8375
+      },
+      "2006": {
+        "total_content": 96,
+        "movies": 82,
+        "tv_shows": 14,
+        "movie_ratio": 0.8541666666666666
+      },
+      "2007": {
+        "total_content": 88,
+        "movies": 74,
+        "tv_shows": 14,
+        "movie_ratio": 0.8409090909090909
+      },
+      "2008": {
+        "total_content": 136,
+        "movies": 113,
+        "tv_shows": 23,
+        "movie_ratio": 0.8308823529411765
+      },
+      "2009": {
+        "total_content": 152,
+        "movies": 118,
+        "tv_shows": 34,
+        "movie_ratio": 0.7763157894736842
+      },
+      "2010": {
+        "total_content": 194,
+        "movies": 154,
+        "tv_shows": 40,
+        "movie_ratio": 0.7938144329896907
+      },
+      "2011": {
+        "total_content": 185,
+        "movies": 145,
+        "tv_shows": 40,
+        "movie_ratio": 0.7837837837837838
+      },
+      "2012": {
+        "total_content": 237,
+        "movies": 173,
+        "tv_shows": 64,
+        "movie_ratio": 0.729957805907173
+      },
+      "2013": {
+        "total_content": 288,
+        "movies": 225,
+        "tv_shows": 63,
+        "movie_ratio": 0.78125
+      },
+      "2014": {
+        "total_content": 351,
+        "movies": 263,
+        "tv_shows": 88,
+        "movie_ratio": 0.7492877492877493
+      },
+      "2015": {
+        "total_content": 560,
+        "movies": 398,
+        "tv_shows": 162,
+        "movie_ratio": 0.7107142857142857
+      },
+      "2016": {
+        "total_content": 902,
+        "movies": 658,
+        "tv_shows": 244,
+        "movie_ratio": 0.729490022172949
+      },
+      "2017": {
+        "total_content": 1032,
+        "movies": 767,
+        "tv_shows": 265,
+        "movie_ratio": 0.7432170542635659
+      },
+      "2018": {
+        "total_content": 1147,
+        "movies": 767,
+        "tv_shows": 380,
+        "movie_ratio": 0.6687009590235397
+      },
+      "2019": {
+        "total_content": 1030,
+        "movies": 633,
+        "tv_shows": 397,
+        "movie_ratio": 0.6145631067961165
+      },
+      "2020": {
+        "total_content": 953,
+        "movies": 517,
+        "tv_shows": 436,
+        "movie_ratio": 0.5424973767051416
+      },
+      "2021": {
+        "total_content": 592,
+        "movies": 277,
+        "tv_shows": 315,
+        "movie_ratio": 0.46790540540540543
+      }
+    },
+    "peak_year": 2018,
+    "peak_content_count": 1147,
+    "recent_movie_ratio": 0.6737583765275926,
+    "total_growth": {
+      "early_2000s": 1004,
+      "2010s": 6879,
+      "2020s": 1545
+    }
+  },
+  "geographical": {
+    "total_countries": 85,
+    "top_countries": {
+      "United States": 3690,
+      "India": 1000,
+      "United Kingdom": 529,
+      "Japan": 247,
+      "France": 224,
+      "Canada": 212,
+      "South Korea": 205,
+      "Spain": 169,
+      "Mexico": 121,
+      "Egypt": 109,
+      "Turkey": 105,
+      "China": 102,
+      "Australia": 97,
+      "Nigeria": 96,
+      "Germany": 95,
+      "Hong Kong": 87,
+      "Taiwan": 86,
+      "Indonesia": 83,
+      "Brazil": 80,
+      "Philippines": 78
+    },
+    "unknown_countries": 831,
+    "us_content": 3690,
+    "international_vs_us": {
+      "us_content": 3690,
+      "international_content": 4401
+    }
+  },
+  "genres": {
+    "total_unique_genres": 42,
+    "top_genres_overall": {
+      "International Movies": 2751,
+      "Dramas": 2426,
+      "Comedies": 1674,
+      "International TV Shows": 1351,
+      "Documentaries": 869,
+      "Action & Adventure": 859,
+      "TV Dramas": 763,
+      "Independent Movies": 756,
+      "Children & Family Movies": 641,
+      "Romantic Movies": 616,
+      "TV Comedies": 581,
+      "Thrillers": 576,
+      "Crime TV Shows": 470,
+      "Kids' TV": 451,
+      "Docuseries": 395
+    },
+    "top_movie_genres": {
+      "International Movies": 2751,
+      "Dramas": 2426,
+      "Comedies": 1674,
+      "Documentaries": 869,
+      "Action & Adventure": 859,
+      "Independent Movies": 756,
+      "Children & Family Movies": 641,
+      "Romantic Movies": 616,
+      "Thrillers": 576,
+      "Music & Musicals": 375
+    },
+    "top_tv_genres": {
+      "International TV Shows": 1351,
+      "TV Dramas": 763,
+      "TV Comedies": 581,
+      "Crime TV Shows": 470,
+      "Kids' TV": 451,
+      "Docuseries": 395,
+      "Romantic TV Shows": 370,
+      "Reality TV": 255,
+      "British TV Shows": 253,
+      "Anime Series": 176
+    },
+    "unknown_genres": 0
+  },
+  "ratings": {
+    "rating_distribution": {
+      "TV-MA": 3206,
+      "TV-14": 2160,
+      "TV-PG": 863,
+      "R": 799,
+      "PG-13": 490,
+      "TV-Y7": 334,
+      "TV-Y": 307,
+      "PG": 287,
+      "TV-G": 220,
+      "NR": 80,
+      "G": 41,
+      "TV-Y7-FV": 6,
+      "Not Rated": 4,
+      "NC-17": 3,
+      "UR": 3,
+      "66 min": 1,
+      "74 min": 1,
+      "84 min": 1
+    },
+    "rating_by_type": {
+      "66 min": {
+        "Movie": 1,
+        "TV Show": 0
+      },
+      "74 min": {
+        "Movie": 1,
+        "TV Show": 0
+      },
+      "84 min": {
+        "Movie": 1,
+        "TV Show": 0
+      },
+      "G": {
+        "Movie": 41,
+        "TV Show": 0
+      },
+      "NC-17": {
+        "Movie": 3,
+        "TV Show": 0
+      },
+      "NR": {
+        "Movie": 75,
+        "TV Show": 5
+      },
+      "Not Rated": {
+        "Movie": 2,
+        "TV Show": 2
+      },
+      "PG": {
+        "Movie": 287,
+        "TV Show": 0
+      },
+      "PG-13": {
+        "Movie": 490,
+        "TV Show": 0
+      },
+      "R": {
+        "Movie": 797,
+        "TV Show": 2
+      },
+      "TV-14": {
+        "Movie": 1427,
+        "TV Show": 733
+      },
+      "TV-G": {
+        "Movie": 126,
+        "TV Show": 94
+      },
+      "TV-MA": {
+        "Movie": 2061,
+        "TV Show": 1145
+      },
+      "TV-PG": {
+        "Movie": 540,
+        "TV Show": 323
+      },
+      "TV-Y": {
+        "Movie": 131,
+        "TV Show": 176
+      },
+      "TV-Y7": {
+        "Movie": 139,
+        "TV Show": 195
+      },
+      "TV-Y7-FV": {
+        "Movie": 5,
+        "TV Show": 1
+      },
+      "UR": {
+        "Movie": 3,
+        "TV Show": 0
+      }
+    },
+    "age_categories": {
+      "family_friendly": 2052,
+      "teen_content": 2650,
+      "mature_content": 4008
+    }
+  },
+  "duration": {
+    "movies": {
+      "count": 6127,
+      "avg_duration": 99.57613840378652,
+      "min_duration": 3,
+      "max_duration": 312,
+      "median_duration": 98.0
+    },
+    "tv_shows": {
+      "count": 2676,
+      "avg_seasons": 1.764947683109118,
+      "min_seasons": 1,
+      "max_seasons": 17,
+      "median_seasons": 1.0
+    }
+  },
+  "cast_crew": {
+    "top_directors": {
+      "Rajiv Chilaka": 22,
+      "Jan Suter": 21,
+      "Ra\u00fal Campos": 19,
+      "Suhas Kadav": 16,
+      "Marcus Raboy": 16,
+      "Jay Karas": 15,
+      "Cathy Garcia-Molina": 13,
+      "Youssef Chahine": 12,
+      "Martin Scorsese": 12,
+      "Jay Chapman": 12,
+      "Steven Spielberg": 11,
+      "Don Michael Paul": 10,
+      "David Dhawan": 9,
+      "Y\u0131lmaz Erdo\u011fan": 9,
+      "Anurag Kashyap": 9,
+      "Shannon Hartman": 9,
+      "Quentin Tarantino": 8,
+      "Robert Rodriguez": 8,
+      "Hakan Alg\u00fcl": 8,
+      "Hanung Bramantyo": 8
+    },
+    "top_cast": {
+      "Shah Rukh Khan": 35,
+      "Julie Tejwani": 32,
+      "Rupa Bhimani": 31,
+      "Anupam Kher": 30,
+      "Akshay Kumar": 29,
+      "Amitabh Bachchan": 26,
+      "Andrea Libman": 25,
+      "Kareena Kapoor": 24,
+      "Paresh Rawal": 24,
+      "Jigna Bhardwaj": 23,
+      "Naseeruddin Shah": 23,
+      "Om Puri": 21,
+      "Adam Sandler": 20,
+      "Rajesh Kava": 20,
+      "Ajay Devgn": 20,
+      "Ashleigh Ball": 20,
+      "Kay Kay Menon": 20,
+      "David Attenborough": 20,
+      "Samuel L. Jackson": 19,
+      "Nawazuddin Siddiqui": 19
+    },
+    "total_unique_directors": 4993,
+    "total_unique_cast": 20961,
+    "prolific_directors": {
+      "Alex Woo": 5,
+      "Stanley Moore": 5,
+      "Robert Luketic": 6,
+      "Abhishek Chaubey": 5,
+      "Steven Spielberg": 11,
+      "Toshiya Shinohara": 7,
+      "Masahiko Murata": 5,
+      "Prakash Satam": 7,
+      "Nagesh Kukunoor": 5,
+      "Lasse Hallstr\u00f6m": 7,
+      "Spike Lee": 5,
+      "Martin Campbell": 5,
+      "Anurag Basu": 5,
+      "David Dhawan": 9,
+      "Dibakar Banerjee": 7,
+      "Milan Luthria": 6,
+      "Rathindran R Prasad": 5,
+      "Mani Ratnam": 5,
+      "Steve Brill": 6,
+      "Vince Marcello": 5,
+      "Priyadarshan": 7,
+      "Rohit Shetty": 5,
+      "Paul Thomas Anderson": 5,
+      "Clint Eastwood": 7,
+      "Ram Gopal Varma": 7,
+      "Quentin Tarantino": 8,
+      "Rajiv Chilaka": 22,
+      "Youssef Chahine": 12,
+      "Jay Roach": 5,
+      "McG": 7,
+      "Lynn Shelton": 5,
+      "David Fincher": 6,
+      "John G. Avildsen": 5,
+      "Antoinette Jadaone": 5,
+      "Michael Simon": 6,
+      "Joe Berlinger": 5,
+      "Don Michael Paul": 10,
+      "Andy Tennant": 5,
+      "Hidenori Inoue": 7,
+      "Steve Ball": 6,
+      "Robert Rodriguez": 8,
+      "Mae Czarina Cruz": 7,
+      "Y\u0131lmaz Erdo\u011fan": 9,
+      "Suhas Kadav": 16,
+      "Kevin Smith": 6,
+      "Ozan A\u00e7\u0131ktan": 6,
+      "Hakan Alg\u00fcl": 8,
+      "K\u0131van\u00e7 Baru\u00f6n\u00fc": 5,
+      "Ashutosh Gowariker": 6,
+      "Ron Howard": 7,
+      "Angga Dwimas Sasongko": 5,
+      "Hanung Bramantyo": 8,
+      "Fernando Ayll\u00f3n": 8,
+      "Troy Miller": 8,
+      "Manny Rodriguez": 6,
+      "Oliver Stone": 5,
+      "Ava DuVernay": 5,
+      "Martin Scorsese": 12,
+      "Prakash Jha": 5,
+      "Cathy Garcia-Molina": 13,
+      "Detlev Buck": 5,
+      "Anurag Kashyap": 9,
+      "Leslie Small": 7,
+      "Justin G. Dyck": 8,
+      "Kunle Afolayan": 8,
+      "Rajkumar Santoshi": 6,
+      "Indra Kumar": 5,
+      "Imtiaz Ali": 6,
+      "Anees Bazmee": 6,
+      "Shigeaki Kubo": 5,
+      "Mahesh Manjrekar": 5,
+      "Jesse V. Johnson": 6,
+      "Khaled Marei": 5,
+      "Niyi Akinmolayan": 5,
+      "Wilson Yip": 5,
+      "Karan Johar": 6,
+      "Zoya Akhtar": 6,
+      "Abbas Alibhai Burmawalla": 5,
+      "Mastan Alibhai Burmawalla": 5,
+      "Sooraj R. Barjatya": 6,
+      "Sameh Abdulaziz": 6,
+      "Mike Smith": 5,
+      "John Paul Tremblay": 5,
+      "Robb Wells": 5,
+      "Marcus Raboy": 16,
+      "Joey So": 6,
+      "Omoni Oboli": 7,
+      "Ryan Polito": 8,
+      "Jay Karas": 15,
+      "Shannon Hartman": 9,
+      "Lance Bangs": 8,
+      "Noah Baumbach": 7,
+      "Steven Soderbergh": 6,
+      "Vlad Yudin": 6,
+      "Jay Chapman": 12,
+      "Rocky Soraya": 6,
+      "Wenn V. Deramas": 6,
+      "Matt Askem": 6,
+      "Johnnie To": 8,
+      "Robert Vince": 6,
+      "Madhur Bhandarkar": 5,
+      "S.S. Rajamouli": 7,
+      "Vishal Bhardwaj": 5,
+      "Ishi Rudell": 5,
+      "Mike Clattenburg": 5,
+      "Ra\u00fal Campos": 19,
+      "Jan Suter": 21,
+      "Umesh Mehra": 8,
+      "Rajiv Mehra": 5,
+      "Thierry Donard": 5,
+      "William Lau": 6,
+      "Wong Jing": 6,
+      "Lilly Wachowski": 5,
+      "Lana Wachowski": 5,
+      "Ken Burns": 5,
+      "Riri Riza": 6,
+      "Tilak Shetty": 6,
+      "David Batty": 5,
+      "Poj Arnon": 5
+    }
+  }
+}
